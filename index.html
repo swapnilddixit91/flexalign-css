@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexAlign.css - Flexbox Alignment Utilities Demo</title>
+    <link rel="stylesheet" href="flexalign.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        .demo-section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .demo-box {
+            background: #f8f9fa;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            min-height: 150px;
+        }
+
+        .demo-item {
+            background: #667eea;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 6px;
+            margin: 5px;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+        }
+
+        .code-block {
+            background: #2d3748;
+            color: #68d391;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            margin-top: 10px;
+            overflow-x: auto;
+        }
+
+        .label {
+            display: block;
+            font-weight: 600;
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .installation {
+            background: #f0f4ff;
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin-bottom: 40px;
+        }
+
+        .installation h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 50px;
+            border-top: 2px solid #eee;
+            color: #666;
+        }
+
+        .github-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .github-link:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FlexAlign.css</h1>
+            <p class="tagline">A lightweight CSS utility library for flexbox alignment</p>
+        </header>
+
+        <div class="installation">
+            <h3>Installation</h3>
+            <p>Include FlexAlign.css in your project via CDN:</p>
+            <div class="code-block">&lt;link rel="stylesheet" href="flexalign.min.css"&gt;</div>
+            <p style="margin-top: 15px;">Or install via npm:</p>
+            <div class="code-block">npm install flexalign-css</div>
+        </div>
+
+        <div class="demo-section">
+            <h2>Justify Content - Horizontal Alignment</h2>
+            
+            <span class="label">justify-start - Items align to the left (flex-start)</span>
+            <div class="demo-box flex justify-start">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-start"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">justify-end - Items align to the right (flex-end)</span>
+            <div class="demo-box flex justify-end">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-end"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">justify-center - Items align at the center</span>
+            <div class="demo-box flex justify-center">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-center"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">justify-between - Equal spacing between items</span>
+            <div class="demo-box flex justify-between">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-between"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">justify-around - Equal spacing around items</span>
+            <div class="demo-box flex justify-around">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-around"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">justify-evenly - Equal spacing between and around items</span>
+            <div class="demo-box flex justify-evenly">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-evenly"&gt;...&lt;/div&gt;</div>
+        </div>
+
+        <div class="demo-section">
+            <h2>Align Items - Vertical Alignment</h2>
+            
+            <span class="label">align-start - Items align to the top (flex-start)</span>
+            <div class="demo-box flex align-start" style="min-height: 200px;">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item" style="padding: 30px 25px;">Tall Item</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex align-start"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">align-center - Items align at vertical center</span>
+            <div class="demo-box flex align-center" style="min-height: 200px;">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item" style="padding: 30px 25px;">Tall Item</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex align-center"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">align-end - Items align to the bottom (flex-end)</span>
+            <div class="demo-box flex align-end" style="min-height: 200px;">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item" style="padding: 30px 25px;">Tall Item</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex align-end"&gt;...&lt;/div&gt;</div>
+        </div>
+
+        <div class="demo-section">
+            <h2>Combined Alignment</h2>
+            
+            <span class="label">Center Everything - justify-center + align-center</span>
+            <div class="demo-box flex justify-center align-center" style="min-height: 200px;">
+                <div class="demo-item">Perfectly Centered!</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-center align-center"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">Space Between + Vertical Center</span>
+            <div class="demo-box flex justify-between align-center" style="min-height: 150px;">
+                <div class="demo-item">Left</div>
+                <div class="demo-item">Center</div>
+                <div class="demo-item">Right</div>
+            </div>
+            <div class="code-block">&lt;div class="flex justify-between align-center"&gt;...&lt;/div&gt;</div>
+        </div>
+
+        <div class="demo-section">
+            <h2>Flex Direction</h2>
+            
+            <span class="label">flex-column - Vertical layout</span>
+            <div class="demo-box flex flex-column align-center">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+            </div>
+            <div class="code-block">&lt;div class="flex flex-column align-center"&gt;...&lt;/div&gt;</div>
+
+            <span class="label">flex-wrap - Allow items to wrap</span>
+            <div class="demo-box flex flex-wrap justify-around">
+                <div class="demo-item">Item 1</div>
+                <div class="demo-item">Item 2</div>
+                <div class="demo-item">Item 3</div>
+                <div class="demo-item">Item 4</div>
+                <div class="demo-item">Item 5</div>
+                <div class="demo-item">Item 6</div>
+            </div>
+            <div class="code-block">&lt;div class="flex flex-wrap justify-around"&gt;...&lt;/div&gt;</div>
+        </div>
+
+        <footer>
+            <p>FlexAlign.css - MIT License</p>
+            <a href="https://github.com/yourusername/flexalign-css" class="github-link">View on GitHub</a>
+        </footer>
+    </div>
+</body>
+</html>

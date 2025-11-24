@@ -1,0 +1,36 @@
+{
+  "name": "flexalign-css",
+  "version": "1.0.0",
+  "description": "A lightweight CSS utility library for flexbox alignment",
+  "main": "flexalign.css",
+  "style": "flexalign.css",
+  "files": [
+    "flexalign.css",
+    "flexalign.min.css",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "serve": "python3 -m http.server 5000"
+  },
+  "keywords": [
+    "css",
+    "flexbox",
+    "flex",
+    "alignment",
+    "utility",
+    "library",
+    "responsive",
+    "layout"
+  ],
+  "author": "Swapnil Dixit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swapnilddixit91/flexalign-css.git"
+  },
+  "bugs": {
+    "url": "https://github.com/swapnilddixit91/flexalign-css/issues"
+  },
+  "homepage": "https://github.com/swapnilddixit91/flexalign-css#readme"
+}
